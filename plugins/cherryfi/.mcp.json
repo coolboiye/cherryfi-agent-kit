@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "cherryfi": {
+      "type": "http",
+      "url": "${CHERRYFI_URL:-https://cherryfi.vercel.app}/api/mcp",
+      "headers": { "Authorization": "Bearer ${CHERRYFI_API_KEY}" }
+    }
+  }
+}

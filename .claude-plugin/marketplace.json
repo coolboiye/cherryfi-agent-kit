@@ -1,0 +1,13 @@
+{
+  "name": "cherryfi",
+  "owner": { "name": "CherryFi" },
+  "metadata": { "description": "CherryFi for Claude Code: the MCP server plus skills for working with a startup's finances, CRM and planner." },
+  "plugins": [
+    {
+      "name": "cherryfi",
+      "source": "./plugins/cherryfi",
+      "description": "Connects Claude Code to your CherryFi venture (live finances, invoices, expenses, deals, planner, coach) with skills for setup and month-end.",
+      "version": "1.0.0"
+    }
+  ]
+}
