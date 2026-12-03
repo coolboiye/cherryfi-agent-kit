@@ -6,8 +6,8 @@
     {
       "name": "cherryfi",
       "source": "./plugins/cherryfi",
-      "description": "Connects Claude Code to your CherryFi venture (live finances, invoices, expenses, deals, planner, coach) with skills for setup and month-end.",
-      "version": "1.0.0"
+      "description": "Connects Claude Code to your CherryFi venture (live finances, invoices, expenses, deals, planner, coach) with skills for setup, month-end, logging expenses, the investor update, runway reviews and pipeline clean-up.",
+      "version": "1.1.0"
     }
   ]
 }

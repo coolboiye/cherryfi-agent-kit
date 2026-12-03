@@ -1,6 +1,6 @@
 {
   "name": "cherryfi",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Work with your CherryFi venture from Claude Code: live finances, invoices, expenses, CRM, planner and the AI coach, with founder approval for anything sent outside CherryFi.",
   "author": { "name": "CherryFi" },
   "homepage": "https://cherryfi.vercel.app/docs/integrations/ai-assistants",
